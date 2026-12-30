@@ -1,0 +1,31 @@
+{
+  "$schema": "https://schemas.runtipi.io/v2/app-info.json",
+  "name": "OpenPost",
+  "id": "openpost",
+  "available": true,
+  "exposable": true,
+  "dynamic_config": true,
+  "port": 8095,
+  "tipi_version": 1,
+  "version": "v9.49.0",
+  "categories": ["social"],
+  "description": "Planificateur de publications pour les réseaux sociaux (Bluesky, Mastodon, Threads, LinkedIn, Facebook Pages…), auto-hébergé, avec PostgreSQL 17 intégré.",
+  "short_desc": "Programmer ses publications sur les réseaux sociaux",
+  "author": "getopenpost",
+  "source": "https://github.com/getopenpost/openpost",
+  "website": "https://openpo.st",
+  "form_fields": [
+    {
+      "type": "url",
+      "label": "Adresse publique d'OpenPost (sans / final)",
+      "hint": "Sert aux retours OAuth et aux médias. À fixer avant le premier démarrage.",
+      "default": "https://oz.tail9a5c1.ts.net:8443",
+      "required": true,
+      "env_variable": "OPENPOST_APP_URL"
+    }
+  ],
+  "supported_architectures": ["amd64"],
+  "created_at": 1798631825000,
+  "updated_at": 1798631825000,
+  "min_tipi_version": "4.5.0"
+}
