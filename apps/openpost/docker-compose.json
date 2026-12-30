@@ -9,14 +9,40 @@
       "internalPort": 8080,
       "stopGracePeriod": "30s",
       "environment": [
-        { "key": "OPENPOST_EDITION", "value": "selfhost" },
-        { "key": "OPENPOST_PORT", "value": "8080" },
-        { "key": "OPENPOST_MEDIA_PATH", "value": "/data/media" },
-        { "key": "OPENPOST_APP_URL", "value": "${OPENPOST_APP_URL}" },
-        { "key": "TZ", "value": "${TZ}" }
+        {
+          "key": "OPENPOST_EDITION",
+          "value": "selfhost"
+        },
+        {
+          "key": "OPENPOST_PORT",
+          "value": "8080"
+        },
+        {
+          "key": "OPENPOST_MEDIA_PATH",
+          "value": "/data/media"
+        },
+        {
+          "key": "OPENPOST_APP_URL",
+          "value": "${OPENPOST_APP_URL}"
+        },
+        {
+          "key": "OPENPOST_PUBLIC_URL",
+          "value": "${OPENPOST_APP_URL}"
+        },
+        {
+          "key": "OPENPOST_TRUSTED_PROXY_CIDRS",
+          "value": "${OPENPOST_TRUSTED_PROXY_CIDRS:-172.18.0.1/32}"
+        },
+        {
+          "key": "TZ",
+          "value": "${TZ}"
+        }
       ],
       "volumes": [
-        { "hostPath": "${APP_DATA_DIR}/data", "containerPath": "/data" }
+        {
+          "hostPath": "${APP_DATA_DIR}/data",
+          "containerPath": "/data"
+        }
       ]
     }
   ]

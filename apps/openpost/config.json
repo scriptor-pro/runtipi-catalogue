@@ -6,9 +6,11 @@
   "exposable": true,
   "dynamic_config": true,
   "port": 8095,
-  "tipi_version": 1,
+  "tipi_version": 2,
   "version": "v9.49.0",
-  "categories": ["social"],
+  "categories": [
+    "social"
+  ],
   "description": "Planificateur de publications pour les réseaux sociaux (Bluesky, Mastodon, Threads, LinkedIn, Facebook Pages…), auto-hébergé, avec PostgreSQL 17 intégré.",
   "short_desc": "Programmer ses publications sur les réseaux sociaux",
   "author": "getopenpost",
@@ -22,10 +24,20 @@
       "default": "https://oz.tail9a5c1.ts.net:8443",
       "required": true,
       "env_variable": "OPENPOST_APP_URL"
+    },
+    {
+      "type": "text",
+      "label": "Réseaux du proxy de confiance (CIDR)",
+      "hint": "Adresse par laquelle le reverse proxy (ici tailscale serve via docker-proxy) atteint le conteneur. Sur oz : passerelle Docker 172.18.0.1.",
+      "default": "172.18.0.1/32",
+      "required": false,
+      "env_variable": "OPENPOST_TRUSTED_PROXY_CIDRS"
     }
   ],
-  "supported_architectures": ["amd64"],
+  "supported_architectures": [
+    "amd64"
+  ],
   "created_at": 1798631825000,
-  "updated_at": 1798631825000,
+  "updated_at": 1798632523307,
   "min_tipi_version": "4.5.0"
 }
