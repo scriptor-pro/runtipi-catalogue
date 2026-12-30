@@ -43,6 +43,11 @@
           "hostPath": "${APP_DATA_DIR}/data",
           "containerPath": "/data"
         }
+      ],
+      "entrypoint": "/bin/sh",
+      "command": [
+        "-c",
+        "[ -d /data/postgres/data ] && chmod 700 /data/postgres/data; [ -d /data/secrets ] && chmod -R go-rwx /data/secrets; exec /usr/local/bin/openpost-entrypoint ./openpost all"
       ]
     }
   ]
