@@ -4,7 +4,7 @@
   "services": [
     {
       "name": "openpost",
-      "image": "ghcr.io/getopenpost/openpost:v9.49.0",
+      "image": "ghcr.io/getopenpost/openpost:v9.50.0",
       "isMain": true,
       "internalPort": 8080,
       "stopGracePeriod": "30s",
